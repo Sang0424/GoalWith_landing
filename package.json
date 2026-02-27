@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@types/react-scroll": "^1.8.10",
+    "@vercel/analytics": "^1.6.1",
     "framer-motion": "^12.34.3",
     "lottie-react": "^2.4.1",
     "lucide-react": "^0.575.0",
