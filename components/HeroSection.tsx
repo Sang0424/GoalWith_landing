@@ -92,8 +92,8 @@ export default function HeroSection() {
           className="relative flex items-center justify-center"
         >
           {/* Phone Mockup Placeholder */}
-          <div className="relative flex items-center justify-center gap-4 sm:gap-8">
-            <div className="relative h-[480px] w-[240px] overflow-hidden rounded-[2.5rem] border-[6px] border-foreground/10 bg-white shadow-2xl transition-all duration-500 hover:-translate-y-2 sm:h-[540px] sm:w-[270px]">
+          <div className="relative flex flex-col items-center justify-center gap-8 sm:flex-row sm:gap-4 lg:gap-8">
+            <div className="relative h-[380px] w-[190px] overflow-hidden rounded-[2rem] border-[6px] border-foreground/10 bg-white shadow-2xl transition-all duration-500 hover:-translate-y-2 sm:h-[480px] sm:w-[240px] lg:h-[540px] lg:w-[270px]">
               <Image
                 src="/Home.png"
                 alt="Phone Mockup 1"
@@ -101,7 +101,7 @@ export default function HeroSection() {
                 className="object-cover"
               />
             </div>
-            <div className="relative mt-12 h-[480px] w-[240px] overflow-hidden rounded-[2.5rem] border-[6px] border-foreground/10 bg-white shadow-2xl transition-all duration-500 hover:-translate-y-2 sm:h-[540px] sm:w-[270px]">
+            <div className="relative h-[380px] w-[190px] overflow-hidden rounded-[2rem] border-[6px] border-foreground/10 bg-white shadow-2xl transition-all duration-500 hover:-translate-y-2 sm:mt-12 sm:h-[480px] sm:w-[240px] lg:h-[540px] lg:w-[270px]">
               <Image
                 src="/Verification.png"
                 alt="Phone Mockup 2"
